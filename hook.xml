@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hookstore>
+    <hook type="lang">
+        <value>en_GB</value>
+        <value>es_ES</value>
+    </hook>
+    <hook type="cdentry">
+        <identifier>cd_kesdbstatus</identifier>
+        <translation>28000</translation>
+        <category>security</category>
+        <available>kesdbstatus</available>
+    </hook>
+</hookstore>

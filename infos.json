@@ -1,0 +1,13 @@
+{
+    "name"        : "kesdbstatus",
+    "displayName" : "Kaspersky Endpoint Security DB Status",
+    "description" : {
+        "en" : "Shows KES version, database date, number of records and last sync status. Detects avp.com dynamically regardless of installed version.",
+        "es" : "Muestra version de KES, fecha de base de datos, registros y estado de sincronizacion. Detecta avp.com dinamicamente sin depender de la version instalada."
+    },
+    "version"     : "1.0",
+    "licence"     : "GPLv3",
+    "author"      : ["Panacea Consultores"],
+    "category"    : "security",
+    "homepage"    : ""
+}
